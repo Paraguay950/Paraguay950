@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi there, I'm Paraguay950 📝
 
-<!--
-**Paraguay950/Paraguay950** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Build engineer · learning Italian
 
-Here are some ideas to get you started:
+**Daily drivers:** JavaScript & Node.js, JavaScript, C++ & Python, Perl, C++, Elixir
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### About me
+
+- 💬 Ask me about type systems
+- 🔭 Currently building a data pipeline
+- 📍 Based in Copenhagen
+- 🌱 Learning German and Arabic
+
+### What I'm up to
+
+- 🧪 Exploring self-hosting
+- 🔨 Building an open-source library
+- 📚 Learning JavaScript and PHP
+
+_Thanks for reading — feel free to look around._
